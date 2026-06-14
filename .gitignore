@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal Ortamlar
+.venv/
+venv/
+env/
+.env
+
+# Uygulama Verileri ve Logları
+data/
+logs/
+
+# Streamlit ve IDE Ayarları
+.streamlit/config.toml
+.idea/
+.vscode/
+.DS_Store
+*.log
+*.sqlite
